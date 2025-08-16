@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cadastre seu Contato</h1>
+    </header>
+    <div class="container">
+        <form id="formulario">
+            <label for="nome-contato">Nome Completo: </label>
+            <input id="nome-contato" type="text" placeholder="Ex: Julio Cesar" required>
+            <p id="nome-invalido">Nome inválido!</p>
+            <label for="numero-contato">Telefone: </label>
+            <input id="numero-contato" type="number" placeholder="Ex: 00123456789" required>
+            <p id="numero-invalido">Número inválido!</p>
+            <button type="submit">Cadastrar</button>
+        </form>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Contato</th>
+                </tr>
+            </thead>
+            <tbody id="corpo-tabela">
+            </tbody>
+        </table>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

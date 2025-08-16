@@ -1,0 +1,92 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: lightblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 {
+    margin: 40px 0px 20px 0px;
+    font-size: 40px;
+    border-bottom: 2px dotted black;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    background-color: lightgray;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+table {
+    width: 100%;
+    border-spacing: 0px;
+    margin-top: 12px;
+}
+
+table th {
+    font-weight: bold;
+    font-size: 24px;
+    padding: 12px;
+    border-bottom: 2px solid black;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.438);
+    text-align: center;
+    font-size: 18px;
+}
+
+input {
+    width: 50%;
+    font-size: 20px;
+    background-color: rgba(255, 255, 255, 0.781);
+    border: none;
+}
+
+label {
+    padding: 4px;
+    font-size: 20px;
+}
+
+button {
+    width: 50%;
+    margin-top: 10px;
+    height: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: rgb(141, 230, 201);
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: rgb(191, 231, 219);
+    font-weight: normal;
+}
+
+#nome-invalido {
+    display: none;
+    color: red;
+    font-size: 16px;
+}
+
+#numero-invalido {
+    display: none;
+    color: red;
+    font-size: 16px;
+}
+
